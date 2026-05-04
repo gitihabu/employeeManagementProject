@@ -1,0 +1,92 @@
+/*
+ * Small global stylesheet.
+ * Keeps the demo readable without spending too much time on custom styling. Bootstrap handles most UI styling.
+ */
+body {
+  background: #f7f8fb;
+}
+
+.page-shell {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.card-soft {
+  border: 0;
+  box-shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
+  border-radius: 18px;
+}
+
+.required::after {
+  content: ' *';
+  color: #dc3545;
+}
+
+.document-link {
+  word-break: break-word;
+}
+
+/*
+ * Footer layout added for the requested page footer.
+ * The left section holds the reserved text, while the right section holds the footer links.
+ */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-footer {
+  background: #212529;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 16px 0;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  font-size: 0.95rem;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  text-transform: lowercase;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+
+/*
+ * This wrapper gives the auth card a stable readable width on both large and small screens.
+ */
+.auth-page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+}
